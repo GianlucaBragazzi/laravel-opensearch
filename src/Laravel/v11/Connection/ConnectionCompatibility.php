@@ -13,20 +13,20 @@ trait ConnectionCompatibility
     public function getSchemaGrammar()
     {
         // @phpstan-ignore-next-line
-        return new Schema\Grammars\Grammar;
+        return new Schema\Grammars\Grammar($this);
     }
 
     /** {@inheritdoc} */
     protected function getDefaultQueryGrammar(): Query\Grammar
     {
         // @phpstan-ignore-next-line
-        return new Query\Grammar;
+        return new Query\Grammar($this);
     }
 
     /** {@inheritdoc} */
     protected function getDefaultSchemaGrammar(): Schema\Grammars\Grammar
     {
         // @phpstan-ignore-next-line
-        return new Schema\Grammars\Grammar;
+        return new Schema\Grammars\Grammar($this);
     }
 }

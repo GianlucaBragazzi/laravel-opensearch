@@ -521,7 +521,7 @@ class Connection extends BaseConnection
      * @param  array  $params
      * @param  array  $bindings
      */
-    public function select($params, $bindings = [], $useReadPdo = true)
+    public function select($params, $bindings = [], $useReadPdo = true, array $fetchUsing = [])
     {
         return $this->run(
             $this->addClientParams($params),
